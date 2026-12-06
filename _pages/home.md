@@ -35,10 +35,6 @@ I am a Ph.D. student in Economics at Boston College. I am interested in macroeco
 [6] &nbsp; **Why has U.S. Inflation Become Harder to Forecast? Redux**  <br>
 <sub> &emsp;&emsp;&ensp;  With Pablo A. Guerron-Quintana </sub>
 
-[7] &nbsp; **The "Availability Doctrine" Revisited: Financial Constraints at the Extensive Margin**  <br>
-<sub> &emsp;&emsp;&ensp; </sub>
-
-
 ## Publication
 
 [1] &nbsp; **Optimal Taxation of Inflation**  <br>
