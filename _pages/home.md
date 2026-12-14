@@ -38,19 +38,20 @@ I am a Ph.D. student in Economics at Boston College. I am interested in macroeco
 ## Publication
 
 [1] &nbsp; **Optimal Taxation of Inflation**  <br>
-<sub> &emsp;&emsp;&ensp;  With Damien Capelle, **American Economic Journal: Macroeconomics, 18 (4): 64&ndash;93.** [Link](https://www.aeaweb.org/articles?id=10.1257/mac.20240248). Previous version: [IMF Working Paper 2023/254](https://www.imf.org/en/Publications/WP/Issues/2023/12/08/Optimal-Taxation-of-Inflation-542215) </sub>
+<sub> &emsp;&emsp;&ensp;  With Damien Capelle, **American Economic Journal: Macroeconomics, 18 (4): 64&ndash;93, 2016.** [Link](https://www.aeaweb.org/articles?id=10.1257/mac.20240248). Previous version: [IMF Working Paper 2023/254](https://www.imf.org/en/Publications/WP/Issues/2023/12/08/Optimal-Taxation-of-Inflation-542215) </sub>
 
 
 ## Policy and Other Papers
 
-[1] &nbsp; **Banks’ Joint Exposure to Market and Run Risk**  <br>
-<sub> &emsp;&emsp;&ensp;  With Alexander Copestake and Divya Kirti,  [IMF Working Paper 2023/200](https://www.imf.org/en/Publications/WP/Issues/2023/09/23/Banks-Joint-Exposure-to-Market-and-Run-Risk-539390) </sub>
+[1] &nbsp; **Tracking Economic and Financial Policies During COVID-19: An Announcement-Level Database**  <br>
+<sub> &emsp;&emsp;&ensp;  With Divya Kirti, Maria Soledad Martinez Peria, Prachi Mishra, and Jan Strasky, [IMF Working Paper 2022/114](https://www.imf.org/en/Publications/WP/Issues/2022/06/03/Tracking-Economic-and-Financial-Policies-During-COVID-19-An-Announcement-Level-Database-518896) </sub>
 
 [2] &nbsp; **Financial Heterogeneity, Investment, and Firm Interactions**  <br>
 <sub> &emsp;&emsp;&ensp;  [IMF Working Paper 2023/110](https://www.imf.org/en/Publications/WP/Issues/2023/05/26/Financial-Heterogeneity-Investment-and-Firm-Interactions-533844). Presentation: EEA Barcelona (2023), Midwest Econometrics (2023) </sub>
 
-[3] &nbsp; **Tracking Economic and Financial Policies During COVID-19: An Announcement-Level Database**  <br>
-<sub> &emsp;&emsp;&ensp;  With Divya Kirti, Maria Soledad Martinez Peria, Prachi Mishra, and Jan Strasky, [IMF Working Paper 2022/114](https://www.imf.org/en/Publications/WP/Issues/2022/06/03/Tracking-Economic-and-Financial-Policies-During-COVID-19-An-Announcement-Level-Database-518896) </sub>
+[3] &nbsp; **Banks’ Joint Exposure to Market and Run Risk**  <br>
+<sub> &emsp;&emsp;&ensp;  With Alexander Copestake and Divya Kirti,  [IMF Working Paper 2023/200](https://www.imf.org/en/Publications/WP/Issues/2023/09/23/Banks-Joint-Exposure-to-Market-and-Run-Risk-539390) </sub>
 
-
-
+[4] &nbsp; **Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles**  <br>
+<sub> &emsp;&emsp;&ensp;  Cook, Nikolai et al. (2016), [I4R Discussion Paper Series, No. 364](https://www.econstor.eu/bitstream/10419/345384/1/I4R-DP364.pdf), Institute for
+Replication (I4R) </sub>
