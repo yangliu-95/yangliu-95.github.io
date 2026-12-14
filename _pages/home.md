@@ -53,5 +53,5 @@ I am a Ph.D. student in Economics at Boston College. I am interested in macroeco
 <sub> &emsp;&emsp;&ensp;  With Alexander Copestake and Divya Kirti,  [IMF Working Paper 2023/200](https://www.imf.org/en/Publications/WP/Issues/2023/09/23/Banks-Joint-Exposure-to-Market-and-Run-Risk-539390) </sub>
 
 [4] &nbsp; **Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles**  <br>
-<sub> &emsp;&emsp;&ensp;  Cook, Nikolai et al. (2026), [I4R Discussion Paper Series, No. 364](https://www.econstor.eu/bitstream/10419/345384/1/I4R-DP364.pdf), Institute for
+<sub> &emsp;&emsp;&ensp;  Contributing author to Cook, Nikolai et al. (2026), [I4R Discussion Paper Series, No. 364](https://www.econstor.eu/bitstream/10419/345384/1/I4R-DP364.pdf), Institute for
 Replication (I4R) </sub>
